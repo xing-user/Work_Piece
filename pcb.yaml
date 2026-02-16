@@ -1,0 +1,11 @@
+path: ./pcb_data  # 这里的路径是相对于 train.py 执行位置的
+train: images/train
+val: images/val
+
+names:
+  0: missing_hole
+  1: mouse_bite
+  2: open_circuit
+  3: short
+  4: spur
+  5: spurious_copper

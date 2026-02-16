@@ -1,0 +1,31 @@
+# 字节码与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 深度学习权重文件 (非常重要，防止超限)
+*.weights
+*.engine
+
+# 训练结果与日志
+wandb/
+*.log
+Inspection_Results
+defects_records
+inference_results_gradcam
+
+# 数据集 (建议单独存储，不上传 Git)
+datasets/
+data/*.zip
+data/*.tar.gz
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE 与系统文件
+.vscode/
+.idea/
+.DS_Store
+/runs/
